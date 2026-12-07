@@ -1,8 +1,31 @@
 {
     "TMCL-IDE":{
-        "latest": "4.13.0",
+        "latest": "4.14.0",
         "ChangeLog":[
             {
+                "tag_name":   "4.14.0",
+                "created_at": "2026-12-04T17:40:00Z",
+                "updated_at": "2026-12-07T10:10:00Z",
+                "public_url": "https://www.analog.com/en/resources/evaluation-hardware-and-software/software/software-download.html?swpart=SD_4NLKWKG",
+                "linux_url":  "https://www.analog.com/en/resources/evaluation-hardware-and-software/software/software-download.html?swpart=SD_X35DWZT",
+                "topics": [
+                    "TMC6460 Wizard<ul type=\"circle\">
+                    <li>Adding better support to configure velocity and position loop down sampling factors.</li>
+                    <li>Adding better support to configure velocity meter.</li>
+                    <li>Current loop tuning:</li>
+                    <ul><li>UI updates. The user can now design the step response based on as simulation and can then compare simulated with actual results.</li>
+                    <li>Adding choice to manually input datasheet R&L values if automatic identification fails.</li>
+                    <li>For automatic identification, adding protection to abort measurement when supply voltage drops during the measurement.</li></ul>
+                    <li>Velocity loop tuning updated:</li>
+                    <ul><li>Autotuning is now the default.</li>
+                    <li>Updated velocity loop system id algorithm. The latest version should work significantly more reliable with low resolution encoders such as hall.</li>
+                    <li>Fixing an issue with performing system id in constraint applications.</li></ul>
+                    <li>Multiple minor bug fixes.</li></ul>",
+                    "Add TMC3241 EVAL<ul type=\"circle\"></ul>",
+                    "TMC9660 | TMC5262 TMC2262<ul type=\"circle\">
+                    <li>Bug fixes.</li></ul>"
+                ]
+            },{
                 "tag_name":   "4.13.0",
                 "created_at": "2026-08-17T15:20:00Z",
                 "updated_at": "2026-08-19T16:10:00Z",

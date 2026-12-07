@@ -1,12 +1,37 @@
 # TMCL-IDE Change-Log
 
-### Version 4.13.0 released
+### Version 4.14.0 released
 [1]: https://www.analog.com/en/resources/evaluation-hardware-and-software/software/software-download.html?swpart=SD_KYC4128
 [2]: https://www.analog.com/en/resources/evaluation-hardware-and-software/software/software-download.html?swpart=SD_XD2OTWG
 
 Download the latest TMCL-IDE installer from **Software Download | Analog Devices**: [Windows][1] or [Linux][2].      
 
 ---
+
+- **TMC6460 Wizard**
+>+ Adding better support to configure velocity and position loop down sampling factors. 
+
+>+ Adding better support to configure velocity meter.
+
+>+ Current loop tuning:
+>>* UI updates. The user can now design the step response based on as simulation and can then compare simulated with actual results. 
+>>* Adding choice to manually input datasheet R&L values if automatic identification fails. 
+>>* For automatic identification, adding protection to abort measurement when supply voltage drops during the measurement. 
+
+>+ Velocity loop tuning updated: 
+>>* Autotuning is now the default.
+>>* Updated velocity loop system id algorithm. The latest version should work significantly more reliable with low resolution encoders such as hall.
+>>* Fixing an issue with performing system id in constraint applications.
+
+>+ Multiple minor bug fixes.
+
+- **Add TMC3241 EVAL**
+
+- **TMC9660 | TMC5262 TMC2262**
+>+ Bug fixes.
+
+<!--  <i>
+### Version 4.13.0 released
 
 - **TMC6460 Wizard**
 >   Added new automatic velocity and position loop autotuning to the Wizard.
@@ -25,7 +50,6 @@ Download the latest TMCL-IDE installer from **Software Download | Analog Devices
 - **TMC6460 Scaling Settings**
 >   Now offers an offline mode that can be used to calculate scaling values.
 
-<!--  <i>
 ### Version 4.12.0 released
 
 - TMC9660
